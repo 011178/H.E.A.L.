@@ -184,7 +184,7 @@ input::placeholder {
     box-sizing: border-box;
 }
 
-.hygiene-basics {
+.hygiene-sections {
     display: grid;
     grid-template-columns: repeat(2, auto);
     justify-content: center;
