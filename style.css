@@ -267,7 +267,7 @@ input::placeholder {
     display: block;
     width: 100%;
     max-width: 450px;
-    height: auto;
+    height: 600px;
     object-fit: contain;
     margin: 0 auto;
     border-radius: 12px;
@@ -278,7 +278,7 @@ input::placeholder {
     .impact-poster {
         max-width: 400px;
         width: 100%;
-        height: auto;
+        height: 600px;
     }
 }
   
