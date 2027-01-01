@@ -224,7 +224,7 @@ input::placeholder {
         object-fit: contain;
     }
 }
-}
+
 
 /* Responsive styling for smaller screens */
 @media (max-width: 991px) {
@@ -238,6 +238,27 @@ input::placeholder {
         width: 100%;
         max-height: 400px;
         object-fit: contain;
+    }
+}
+
+/* H.E.A.L. Resources Image */
+.heal-image {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    object-fit: contain;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+/* Responsive image sizing */
+@media (max-width: 768px) {
+    .heal-image {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        padding: 0;
     }
 }
   
