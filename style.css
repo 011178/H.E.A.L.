@@ -184,17 +184,88 @@ input::placeholder {
     box-sizing: border-box;
 }
 
-.hygiene-sections {
-    display: grid;
-    grid-template-columns: repeat(2, auto);
-    justify-content: center;
-    align-items: center;
-    column-gap: 100px;
-    row-gap: 30px;
-    width: 100%;
-    padding: 50px;
-    box-sizing: border-box;
+
+/* Main section titles */
+h1 {
+  font-weight: 700;
+  text-align: center;
 }
+
+/* English and Spanish columns */
+.hygiene-basics,
+.hygiene-basics-2 {
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.7;
+  padding: 25px;
+  height: 100%;
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+/* Main section headings */
+.hygiene-basics h2,
+.hygiene-basics-2 h2 {
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin-top: 25px;
+  margin-bottom: 12px;
+}
+
+/* Subheadings */
+.hygiene-basics h3,
+.hygiene-basics-2 h3 {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-top: 18px;
+  margin-bottom: 10px;
+}
+
+/* Paragraphs */
+.hygiene-basics p,
+.hygiene-basics-2 p {
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+/* Lists */
+.hygiene-basics li,
+.hygiene-basics-2 li {
+  font-weight: 400;
+  margin-bottom: 6px;
+}
+
+/* Important words */
+.hygiene-basics strong,
+.hygiene-basics-2 strong {
+  font-weight: 700;
+}
+
+/* Checklists */
+.hygiene-checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.hygiene-checklist li {
+  margin-bottom: 10px;
+}
+
+.hygiene-checklist input[type="checkbox"] {
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+/* Mobile layout */
+@media (max-width: 991px) {
+  .hygiene-basics,
+  .hygiene-basics-2 {
+    padding: 18px;
+  }
+}
+
 
 .resourceimage1 img {
     width: 400px;
