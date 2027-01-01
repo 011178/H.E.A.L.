@@ -262,7 +262,7 @@ input::placeholder {
     }
 }
 
-/* Impact Poster Styling */
+/* Side-by-side impact section */
 .impact-poster {
     display: block;
     width: 100%;
@@ -276,9 +276,7 @@ input::placeholder {
 /* Mobile responsiveness */
 @media (max-width: 991px) {
     .impact-poster {
-        width: 100%;
         max-width: 380px;
-        height: auto;
     }
 }
   
