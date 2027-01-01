@@ -261,6 +261,27 @@ input::placeholder {
         padding: 0;
     }
 }
+
+/* Impact Poster Styling */
+.impact-poster {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 991px) {
+    .impact-poster {
+        max-width: 400px;
+        width: 100%;
+        height: auto;
+    }
+}
+  
   
 
 
